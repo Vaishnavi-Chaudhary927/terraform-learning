@@ -275,7 +275,7 @@ EC2, EBS storage and public IPv4 addresses may consume AWS credits.
 - AWS EC2 Documentation: https://docs.aws.amazon.com/ec2/
 - Terraform AWS Provider: https://registry.terraform.io/providers/hashicorp/aws/latest/docs
 
-## Deployment Screenshots
+## 17. Deployment Screenshots
 
 ### Successful Terraform Apply
 
